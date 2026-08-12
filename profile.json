@@ -1,0 +1,123 @@
+{
+  "player": {
+    "name": "Sri Dhanvanth",
+    "level": "02",
+    "class": "Information Technology",
+    "status": ["ONLINE", "BUILDING", "LEARNING"],
+    "college": "SSN College of Engineering",
+    "summary": "I'm a 2nd-year Information Technology student at SSN College of Engineering with a 9.5 CGPA, interested in software development, AI/ML, problem solving, and building interactive products. I'm focused on turning what I learn into real projects while continuously strengthening my technical foundations.",
+    "stats": [
+      { "label": "CGPA", "value": "9.5" },
+      { "label": "YEAR", "value": "2nd" },
+      { "label": "PROJECTS", "value": "2 Featured" }
+    ]
+  },
+  "skillBranches": [
+    {
+      "id": "programming",
+      "name": "Programming",
+      "accent": "cyan",
+      "skills": [
+        { "name": "C", "tag": "PROFICIENT", "note": "Core language from foundational coursework — used for logic-building and low-level problem solving." },
+        { "name": "C++", "tag": "PROFICIENT", "note": "Primary language for data structures & algorithms practice." },
+        { "name": "Python", "tag": "BUILDING", "note": "General-purpose language used across projects, scripting, and AI/ML exploration." }
+      ]
+    },
+    {
+      "id": "web-development",
+      "name": "Web Development",
+      "accent": "cyan",
+      "skills": [
+        { "name": "HTML", "tag": "PROFICIENT", "note": "Structuring content for interactive interfaces and kiosk-style applications." },
+        { "name": "CSS", "tag": "PROFICIENT", "note": "Styling and layout for responsive, interactive UIs." },
+        { "name": "JavaScript", "tag": "BUILDING", "note": "Adding interactivity and logic to front-end projects." },
+        { "name": "Bootstrap", "tag": "BUILDING", "note": "Rapid, responsive UI scaffolding for web interfaces." }
+      ]
+    },
+    {
+      "id": "cs-fundamentals",
+      "name": "CS Fundamentals",
+      "accent": "violet",
+      "skills": [
+        { "name": "Data Structures", "tag": "BUILDING", "note": "Core structures for organizing and processing data efficiently." },
+        { "name": "Algorithms", "tag": "BUILDING", "note": "Strengthening problem-solving through consistent DSA practice." },
+        { "name": "Object-Oriented Programming", "tag": "PROFICIENT", "note": "Applying OOP principles to structure clean, modular code." },
+        { "name": "File Handling", "tag": "PROFICIENT", "note": "Reading, writing, and managing data through file I/O." },
+        { "name": "Database Fundamentals", "tag": "BUILDING", "note": "Understanding how structured and unstructured data is stored and queried." }
+      ]
+    },
+    {
+      "id": "ai-data",
+      "name": "AI / Data",
+      "accent": "violet",
+      "skills": [
+        { "name": "AI/ML Fundamentals", "tag": "LEARNING", "note": "Building a foundation in machine learning concepts and applications." },
+        { "name": "APIs", "tag": "BUILDING", "note": "Connecting applications to external services and data sources." },
+        { "name": "MongoDB", "tag": "BUILDING", "note": "Working with a NoSQL database for flexible, document-based storage." },
+        { "name": "JSON", "tag": "PROFICIENT", "note": "Structuring and exchanging data across applications." },
+        { "name": "RAG Concepts", "tag": "LEARNING", "note": "Exploring retrieval-augmented generation as part of AI/ML interests." }
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "id": "Q001",
+      "title": "Interactive Kiosk",
+      "category": "Interactive Technology / Software Development",
+      "status": "COMPLETED",
+      "overview": "An interactive kiosk-style application built to explore hands-on interface design and software development beyond the classroom.",
+      "objective": "Design and develop an interactive kiosk experience that is easy to navigate and functionally reliable.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap"],
+      "functionality": [
+        "Interactive, navigable interface for kiosk-style use",
+        "Responsive layout across screen sizes",
+        "Structured front-end logic for smooth interactions"
+      ],
+      "learned": "Strengthened front-end fundamentals and gained practical experience turning a UI concept into a working interactive build.",
+      "links": { "github": "#", "demo": "#" }
+    },
+    {
+      "id": "Q002",
+      "title": "Market Intelligence",
+      "category": "AI / Data / Market Analysis",
+      "status": "COMPLETED",
+      "overview": "A project focused on analyzing and organizing market-related data to surface useful, structured intelligence.",
+      "problem": "Making sense of scattered market data and presenting it in a structured, useful way.",
+      "technologies": ["Python", "APIs", "JSON", "MongoDB"],
+      "functionality": [
+        "Data collection and structuring from available sources",
+        "Storage and retrieval using MongoDB",
+        "Organized output for market analysis"
+      ],
+      "learned": "Gained hands-on experience working with APIs, structured data, and databases in an AI/data-oriented context.",
+      "links": { "github": "#", "demo": "#" }
+    }
+  ],
+  "achievements": [
+    { "id": "A1", "title": "High Achiever", "detail": "9.5 CGPA", "icon": "trophy", "accent": "amber" },
+    { "id": "A2", "title": "Project Builder", "detail": "Built interactive projects", "icon": "hammer", "accent": "cyan" },
+    { "id": "A3", "title": "Tech Explorer", "detail": "Exploring software dev, AI/ML", "icon": "compass", "accent": "violet" }
+  ],
+  "currentMission": {
+    "title": "LEVEL UP",
+    "checklist": [
+      "Strengthen DSA",
+      "Build stronger software dev skills",
+      "Explore AI/ML",
+      "Build real-world projects",
+      "Improve problem solving"
+    ]
+  },
+  "roadmap": [
+    { "id": "R1", "label": "CURRENT LEVEL", "title": "2nd Year", "detail": "Information Technology, SSN College of Engineering.", "state": "current" },
+    { "id": "R2", "label": "NEXT OBJECTIVE", "title": "Advanced DSA + Software Development", "detail": "Deepening data structures, algorithms, and core development skills.", "state": "next" },
+    { "id": "R3", "label": "NEXT OBJECTIVE", "title": "AI/ML + Real-World Projects", "detail": "Applying AI/ML fundamentals to practical, hands-on builds.", "state": "next" },
+    { "id": "R4", "label": "LONG-TERM", "title": "Build Impactful Technology", "detail": "Creating products that solve real problems at scale.", "state": "future" }
+  ],
+  "contact": {
+    "headline": "Ready to build something?",
+    "github": "#",
+    "linkedin": "#",
+    "email": "#"
+  }
+}
